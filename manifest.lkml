@@ -3,7 +3,7 @@ project_name: "marketplace_bqml_ext"
 application: ml-accelerator {
   label: "Machine Learning Accelerator"
   file: "bundle.js"
-  sri_hash: "spnMLxVFVZ71aj3VUpreZGBwpLD9+lzINATVhn47QEAgD5WGV85ID3R9wFiSakLq"
+  sri_hash: "aStVB7V4SDzj3evy+iViTnfVfXU+1kduFpA8Wi0Gdkvib8JmkXpfx+EnjXbbFAsr"
   entitlements: {
     core_api_methods: [
       "all_lookml_models",
